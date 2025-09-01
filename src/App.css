@@ -1,0 +1,132 @@
+body {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 4rem 1rem;
+}
+
+#root {
+  max-width: 600px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 10px 38px rgb(156 39 176 / 0.12);
+  padding: 2rem;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #f865b0;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 5px #ffd1ff;
+}
+
+/* Story Generator Panel */
+
+textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 12px 15px;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  border: 2px solid #f67280;
+  font-size: 1.1rem;
+  resize: vertical;
+  box-shadow: 0 1px 8px #ffb6b9;
+}
+
+select {
+  width: auto;
+  padding: 8px 15px;
+  border-radius: 12px;
+  border: 2px solid #f67280;
+  font-size: 1rem;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+select:focus {
+  border-color: #ff5e6c;
+}
+
+/* Avatar Picker */
+
+.emoji-bar {
+  margin: 1rem 0;
+  background: #ffe5ec;
+  border-radius: 16px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  font-size: 2.5rem;
+}
+
+.emoji-bar button {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  padding: 0.3rem 0.6rem;
+  border-radius: 12px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.emoji-bar button:hover {
+  background-color: #fad0c4;
+  transform: scale(1.2);
+}
+
+.emoji-bar button.selected {
+  background: #f67280;
+  color: white;
+}
+
+/* Generate Button */
+
+button {
+  background: linear-gradient(90deg, #ffb347 0%, #ff5e6c 100%);
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 700;
+  padding: 12px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 8px 18px #ff7b8b;
+  transition: all 0.3s ease;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+
+button:hover {
+  background: linear-gradient(270deg, #f67280, #c06c84);
+  box-shadow: 0 12px 26px #ffcad4;
+}
+
+button:disabled {
+  background: #ffb6b9;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Story View */
+
+.story-view {
+  margin-top: 2rem;
+  background: rgba(255, 240, 246, 0.9);
+  padding: 1.5rem 2rem;
+  border-radius: 18px;
+  font-size: 1.15rem;
+  color: #422a43;
+  white-space: pre-wrap;
+  box-shadow: 0 6px 24px #ffccdd;
+  min-height: 150px;
+}
+

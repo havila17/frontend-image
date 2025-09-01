@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌸 Custom overrides with Tailwind's @apply */
+body {
+  background-image: linear-gradient(to bottom right, #fce7f3, #fef3c7, #ede9fe);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 1.5rem;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  color: #374151;
+}
+
+#root {
+  max-width: 42rem; /* max-w-2xl */
+  width: 100%;      /* w-full */
+  background-color: rgba(255, 255, 255, 0.9); /* bg-white/90 */
+  border-radius: 1rem; /* rounded-2xl */
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05); /* shadow-xl */
+  padding: 1.5rem; /* p-6 */
+}
+
+/* Headings */
+h1 {
+  font-size: 2.25rem; /* text-4xl */
+  font-weight: 800;   /* font-extrabold */
+  margin-bottom: 1.5rem; /* mb-6 */
+  text-align: center; /* text-center */
+  color: #db2777;     /* text-pink-600 */
+  text-shadow: 0 1px 2px rgba(0,0,0,0.25); /* drop-shadow-md */
+}
+
+/* Textarea */
+textarea {
+  width: 100%;
+  min-height: 120px;
+  border-width: 2px;
+  border-color: #f472b6; /* pink-400 */
+  border-style: solid;
+  border-radius: 0.75rem; /* rounded-xl */
+  padding: 0.75rem; /* p-3 */
+  font-size: 1.125rem; /* text-lg */
+  resize: vertical; /* resize-y */
+  box-shadow: 0 1px 2px 0 rgba(0,0,0,0.05); /* shadow-sm */
+  outline: none;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+textarea:focus {
+  box-shadow: 0 0 0 2px #f9a8d4; /* focus:ring-2 focus:ring-pink-300 */
+  border-color: #f9a8d4; /* focus:border-pink-300 */
+  outline: none;
+}
+
+/* Select */
+select {
+  border-width: 2px;
+  border-color: #f472b6; /* pink-400 */
+  border-style: solid;
+  border-radius: 0.5rem; /* rounded-lg */
+  padding-left: 0.75rem; /* px-3 */
+  padding-right: 0.75rem; /* px-3 */
+  padding-top: 0.5rem; /* py-2 */
+  padding-bottom: 0.5rem; /* py-2 */
+  font-size: 1rem; /* text-base */
+  cursor: pointer;
+  outline: none;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+select:focus {
+  box-shadow: 0 0 0 2px #f472b6; /* focus:ring-2 focus:ring-pink-400 */
+  border-color: #f472b6; /* focus:border-pink-400 */
+  outline: none;
+}
+
+/* Avatar Picker */
+.emoji-bar {
+  display: flex;
+  justify-content: center;
+  gap: 1rem; /* gap-4 */
+  background-color: #fce7f3; /* bg-pink-100 */
+  border-radius: 0.75rem; /* rounded-xl */
+  padding: 1rem; /* p-4 */
+  font-size: 1.875rem; /* text-3xl */
+  box-shadow: inset 0 2px 4px 0 rgba(0,0,0,0.06); /* shadow-inner */
+}
+
+.emoji-bar button {
+  padding: 0.5rem; /* p-2 */
+  border-radius: 0.5rem; /* rounded-lg */
+  transition: transform 0.2s, background-color 0.2s;
+  transform: none;
+}
+.emoji-bar button:hover {
+  transform: scale(1.25);
+  background-color: #fbcfe8; /* bg-pink-200 */
+}
+
+.emoji-bar button.selected {
+  background-color: #ec4899; /* bg-pink-500 */
+  color: #fff; /* text-white */
+}
+
+/* Buttons */
+button {
+  background-image: linear-gradient(to right, #fb923c, #ec4899); /* bg-gradient-to-r from-orange-400 to-pink-500 */
+  color: #fff; /* text-white */
+  font-weight: bold; /* font-bold */
+  padding-top: 0.75rem; /* py-3 */
+  padding-bottom: 0.75rem; /* py-3 */
+  border-radius: 1rem; /* rounded-xl */
+  width: 100%; /* w-full */
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1); /* shadow-md */
+  transition: background-image 0.2s, box-shadow 0.2s, color 0.2s;
+}
+button:disabled {
+  background-color: #d1d5db; /* bg-gray-300 */
+  color: #6b7280; /* text-gray-500 */
+  cursor: not-allowed; /* disabled:cursor-not-allowed */
+}
+
+button:hover:enabled {
+  background-image: linear-gradient(to right, #ec4899, #fb923c); /* from-pink-500 to-orange-500 */
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05); /* shadow-lg */
+}
+
+/* Story Box */
+.story-box {
+  background-color: #fdf2f8; /* bg-pink-50 */
+  border-radius: 0.75rem; /* rounded-xl */
+  padding: 1.5rem; /* p-6 */
+  margin-top: 1.5rem; /* mt-6 */
+  font-size: 1.125rem; /* text-lg */
+  color: #374151; /* text-gray-700 */
+  box-shadow: inset 0 2px 4px 0 rgba(0,0,0,0.06); /* shadow-inner */
+  white-space: pre-wrap; /* whitespace-pre-wrap */
+  min-height: 150px; /* min-h-[150px] */
+}
